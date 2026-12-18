@@ -85,7 +85,7 @@ int main(int argc, char **argv)
         QGuiApplication app(argc, argv);
 
         QTranslator appTranslator;
-        loadAppTranslation(appTranslator, QLocale::system());
+        loadAppTranslation(appTranslator, QLocale(QLocale::Arabic)); // Always Arabic
         app.installTranslator(&appTranslator);
     #else
         QApplication app(argc, argv);
