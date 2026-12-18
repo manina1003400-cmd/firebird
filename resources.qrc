@@ -68,6 +68,7 @@
         <file>i18n/zh_CN.qm</file>
         <file>i18n/zh_TW.qm</file>
         <file>i18n/yue_HK.qm</file>
+        <file>i18n/ar.qm</file>
     </qresource>
     <qresource prefix="/keyimages">
         <file>resources/keyimages/questionmark.png</file>
